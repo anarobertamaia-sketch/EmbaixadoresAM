@@ -1,0 +1,6 @@
+{
+  "name": "Portal Embaixadores",
+  "description": "Dashboard dinâmico e gamificado para o programa de embaixadores adolescentes Portal Embaixadores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
